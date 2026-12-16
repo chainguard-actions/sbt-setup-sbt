@@ -1,6 +1,11 @@
 {
   "owner": "sbt",
   "repo": "setup-sbt",
-  "version": "",
-  "url": "https://github.com/sbt/setup-sbt"
+  "version": "v1.6.1",
+  "commit_sha": "9491e4c02f17d1c7117b88ca1d882a6eb61c1895",
+  "url": "https://github.com/sbt/setup-sbt",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
